@@ -1,0 +1,6 @@
+opencv-contrib-python
+numpy
+open3d
+ultralytics
+airsim
+torch    # optional for YOLOv8 GPU
